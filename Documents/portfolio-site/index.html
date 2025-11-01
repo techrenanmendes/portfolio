@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renan Mendes - Desenvolvedor Fullstack</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header com Menu -->
+    <header id="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <a href="#home">RM</a>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#sobre" class="nav-link">Sobre</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projetos" class="nav-link">Projetos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contato" class="nav-link">Contato</a>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Seção Home -->
+    <section id="home" class="section active">
+        <div class="container">
+            <div class="home-content">
+                <h1 class="home-title">Olá, eu sou <span class="highlight">Renan Mendes</span></h1>
+                <p class="home-subtitle">Desenvolvedor Fullstack</p>
+                <p class="home-description">Especializado em Angular e Java</p>
+                <a href="#contato" class="btn-primary">Entre em Contato</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="sobre" class="section">
+        <div class="container">
+            <h2 class="section-title">Sobre Mim</h2>
+            <div class="sobre-content">
+                <div class="sobre-text">
+                    <p>
+                        Olá! Sou Renan Mendes, um desenvolvedor fullstack apaixonado por tecnologia e 
+                        desenvolvimento de software. Com experiência em Angular e Java, trabalho criando 
+                        soluções robustas e escaláveis.
+                    </p>
+                    <p>
+                        Minha jornada na programação me levou a dominar tanto o frontend quanto o backend, 
+                        permitindo-me criar aplicações completas desde a interface do usuário até a lógica 
+                        de negócios e integração com bancos de dados.
+                    </p>
+                    <p>
+                        Estou sempre em busca de novos desafios e oportunidades de aprendizado, mantendo-me 
+                        atualizado com as melhores práticas e tecnologias mais recentes do mercado.
+                    </p>
+                </div>
+                <div class="sobre-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-user"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Skills -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-angular"></i>
+                    <h3>Angular</h3>
+                    <p>Framework frontend para aplicações web modernas</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-java"></i>
+                    <h3>Java</h3>
+                    <p>Desenvolvimento backend robusto e escalável</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML5</h3>
+                    <p>Estruturação semântica de páginas web</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <h3>CSS3</h3>
+                    <p>Estilização e design responsivo</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript</h3>
+                    <p>Programação interativa e dinâmica</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-database"></i>
+                    <h3>Banco de Dados</h3>
+                    <p>Modelagem e consultas SQL</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Projetos -->
+    <section id="projetos" class="section">
+        <div class="container">
+            <h2 class="section-title">Projetos</h2>
+            <div class="projetos-grid" id="projetos-grid">
+                <!-- Projetos serão inseridos via JavaScript -->
+            </div>
+            <div class="projetos-btn-container">
+                <a href="#mais-projetos" class="btn-secondary" id="btn-mais-projetos">Ver Mais Projetos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Mais Projetos -->
+    <section id="mais-projetos" class="section">
+        <div class="container">
+            <h2 class="section-title">Todos os Projetos</h2>
+            <div class="projetos-full-grid" id="projetos-full-grid">
+                <!-- Projetos serão inseridos via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Detalhes do Projeto -->
+    <section id="detalhes-projeto" class="section">
+        <div class="container">
+            <div id="detalhes-content">
+                <!-- Conteúdo será inserido via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="section">
+        <div class="container">
+            <h2 class="section-title">Contato</h2>
+            <div class="contato-content">
+                <p class="contato-text">Entre em contato comigo através das redes sociais:</p>
+                <div class="contato-links">
+                    <a href="https://github.com" target="_blank" class="contato-link">
+                        <i class="fab fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" class="contato-link">
+                        <i class="fab fa-linkedin"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://wa.me/5511999999999" target="_blank" class="contato-link">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <p class="footer-text">Feito por <span class="footer-name">Renan Mendes</span></p>
+            <div class="footer-links">
+                <a href="https://github.com" target="_blank" class="footer-link">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://linkedin.com" target="_blank" class="footer-link">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://wa.me/5511999999999" target="_blank" class="footer-link">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
