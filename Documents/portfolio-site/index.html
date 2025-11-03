@@ -3,11 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Renan Mendes - Desenvolvedor Fullstack</title>
+    <title>Renan Mendes - Desenvolvedor </title>
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
+    <!-- SVG Gradients -->
+    <svg style="display: none;">
+        <defs>
+            <linearGradient id="gradient-wave" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" style="stop-color:#5b16e4;stop-opacity:0.2" />
+                <stop offset="50%" style="stop-color:#8b5cf6;stop-opacity:0.3" />
+                <stop offset="100%" style="stop-color:#5b16e4;stop-opacity:0.2" />
+            </linearGradient>
+            <linearGradient id="gradient-diagonal" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#8b5cf6;stop-opacity:0.15" />
+                <stop offset="50%" style="stop-color:#5b16e4;stop-opacity:0.25" />
+                <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:0.15" />
+            </linearGradient>
+        </defs>
+    </svg>
+
     <!-- Header com Menu -->
     <header id="header">
         <nav class="navbar">
@@ -16,13 +32,7 @@
             </div>
             <ul class="nav-menu" id="nav-menu">
                 <li class="nav-item">
-                    <a href="#home" class="nav-link">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#sobre" class="nav-link">Sobre</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#skills" class="nav-link">Skills</a>
+                    <a href="#home" class="nav-link">home</a>
                 </li>
                 <li class="nav-item">
                     <a href="#projetos" class="nav-link">Projetos</a>
@@ -44,77 +54,83 @@
         <div class="container">
             <div class="home-content">
                 <h1 class="home-title">Olá, eu sou <span class="highlight">Renan Mendes</span></h1>
-                <p class="home-subtitle">Desenvolvedor Fullstack</p>
-                <p class="home-description">Especializado em Angular e Java</p>
+                <p class="home-subtitle">Desenvolvedor</p>
+                <p class="home-description">Desenvolvimento em Angular e Java</p>
                 <a href="#contato" class="btn-primary">Entre em Contato</a>
             </div>
         </div>
-    </section>
-
-    <!-- Seção Sobre -->
-    <section id="sobre" class="section">
-        <div class="container">
-            <h2 class="section-title">Sobre Mim</h2>
-            <div class="sobre-content">
-                <div class="sobre-text">
-                    <p>
-                        Olá! Sou Renan Mendes, um desenvolvedor fullstack apaixonado por tecnologia e 
-                        desenvolvimento de software. Com experiência em Angular e Java, trabalho criando 
-                        soluções robustas e escaláveis.
-                    </p>
-                    <p>
-                        Minha jornada na programação me levou a dominar tanto o frontend quanto o backend, 
-                        permitindo-me criar aplicações completas desde a interface do usuário até a lógica 
-                        de negócios e integração com bancos de dados.
-                    </p>
-                    <p>
-                        Estou sempre em busca de novos desafios e oportunidades de aprendizado, mantendo-me 
-                        atualizado com as melhores práticas e tecnologias mais recentes do mercado.
-                    </p>
-                </div>
-                <div class="sobre-image">
-                    <div class="image-placeholder">
-                        <i class="fas fa-user"></i>
+        <div class="divider-wave">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0,60 C240,120 480,0 720,60 C960,120 1200,0 1440,60 L1440,120 L0,120 Z" fill="currentColor"/>
+            </svg>
+        </div>
+        <div class="sobre-section">
+            <div class="container">
+                <h2 class="section-title">Sobre Mim</h2>
+                <div class="sobre-content">
+                    <div class="sobre-text">
+                        <p>
+                            Olá! Sou Renan Mendes, um desenvolvedor fullstack apaixonado por tecnologia e 
+                            desenvolvimento de software. Com experiência em Angular e Java, trabalho criando 
+                            soluções robustas e escaláveis.
+                        </p>
+                        <p>
+                            Minha jornada na programação me levou a dominar tanto o frontend quanto o backend, 
+                            permitindo-me criar aplicações completas desde a interface do usuário até a lógica 
+                            de negócios e integração com bancos de dados.
+                        </p>
+                        <p>
+                            Estou sempre em busca de novos desafios e oportunidades de aprendizado, mantendo-me 
+                            atualizado com as melhores práticas e tecnologias mais recentes do mercado.
+                        </p>
+                    </div>
+                    <div class="sobre-image">
+                        <div class="image-placeholder">
+                            <i></i>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
-    </section>
-
-    <!-- Seção Skills -->
-    <section id="skills" class="section">
-        <div class="container">
-            <h2 class="section-title">Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <i class="fab fa-angular"></i>
-                    <h3>Angular</h3>
-                    <p>Framework frontend para aplicações web modernas</p>
-                </div>
-                <div class="skill-card">
-                    <i class="fab fa-java"></i>
-                    <h3>Java</h3>
-                    <p>Desenvolvimento backend robusto e escalável</p>
-                </div>
-                <div class="skill-card">
-                    <i class="fab fa-html5"></i>
-                    <h3>HTML5</h3>
-                    <p>Estruturação semântica de páginas web</p>
-                </div>
-                <div class="skill-card">
-                    <i class="fab fa-css3-alt"></i>
-                    <h3>CSS3</h3>
-                    <p>Estilização e design responsivo</p>
-                </div>
-                <div class="skill-card">
-                    <i class="fab fa-js"></i>
-                    <h3>JavaScript</h3>
-                    <p>Programação interativa e dinâmica</p>
-                </div>
-                <div class="skill-card">
-                    <i class="fas fa-database"></i>
-                    <h3>Banco de Dados</h3>
-                    <p>Modelagem e consultas SQL</p>
+        <div class="divider-diagonal">
+            <svg viewBox="0 0 1440 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0,0 L1440,100 L1440,100 L0,100 Z" fill="currentColor"/>
+            </svg>
+        </div>
+        <div class="skills-section">
+            <div class="container">
+                <h2 class="section-title">Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <i class="fab fa-angular"></i>
+                        <h3>Angular</h3>
+                        <p>Framework frontend para aplicações web modernas</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-java"></i>
+                        <h3>Java</h3>
+                        <p>Desenvolvimento backend robusto e escalável</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-html5"></i>
+                        <h3>HTML5</h3>
+                        <p>Estruturação semântica de páginas web</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-css3-alt"></i>
+                        <h3>CSS3</h3>
+                        <p>Estilização e design responsivo</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-js"></i>
+                        <h3>JavaScript</h3>
+                        <p>Programação interativa e dinâmica</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-database"></i>
+                        <h3>Banco de Dados</h3>
+                        <p>Modelagem e consultas SQL</p>
+                    </div>
                 </div>
             </div>
         </div>

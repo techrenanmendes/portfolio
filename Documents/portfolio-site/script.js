@@ -1,25 +1,8 @@
 // Dados dos Projetos
 const projetos = [
+     
     {
         id: 1,
-        titulo: "Sistema de E-commerce",
-        descricao: "Plataforma completa de e-commerce desenvolvida com Angular no frontend e Java Spring Boot no backend. Inclui sistema de autenticação, carrinho de compras e integração com pagamento.",
-        descricaoDetalhada: "Sistema completo de e-commerce desenvolvido do zero com Angular no frontend e Java Spring Boot no backend. A aplicação conta com autenticação de usuários, gerenciamento de produtos, carrinho de compras funcional, sistema de busca avançada, integração com APIs de pagamento e painel administrativo completo para gestão de pedidos e produtos.",
-        tecnologias: ["Angular", "Java", "Spring Boot", "MySQL", "TypeScript"],
-        imagem: "🛒",
-        github: "https://github.com"
-    },
-    {
-        id: 2,
-        titulo: "Dashboard Analytics",
-        descricao: "Dashboard interativo para análise de dados com gráficos em tempo real. Desenvolvido com Angular e integração com APIs REST em Java.",
-        descricaoDetalhada: "Dashboard analytics completo e interativo desenvolvido para visualização de dados em tempo real. Utilizando Angular com componentes reutilizáveis, integração com APIs REST desenvolvidas em Java Spring Boot, gráficos interativos com Chart.js, exportação de relatórios em PDF/Excel, e sistema de notificações em tempo real via WebSocket.",
-        tecnologias: ["Angular", "Java", "Chart.js", "REST API", "WebSocket"],
-        imagem: "📊",
-        github: "https://github.com"
-    },
-    {
-        id: 3,
         titulo: "App de Gestão de Tarefas",
         descricao: "Aplicação web para gerenciamento de tarefas e projetos com funcionalidades de colaboração em equipe.",
         descricaoDetalhada: "Aplicação web completa para gerenciamento de tarefas e projetos em equipe. Desenvolvida com Angular para uma experiência de usuário fluida, backend em Java Spring Boot com arquitetura RESTful, sistema de autenticação e autorização, notificações em tempo real, upload de arquivos, comentários e histórico de atividades.",
@@ -28,7 +11,7 @@ const projetos = [
         github: "https://github.com"
     },
     {
-        id: 4,
+        id: 2,
         titulo: "API REST de Biblioteca",
         descricao: "API RESTful completa para gestão de biblioteca desenvolvida em Java Spring Boot com documentação Swagger.",
         descricaoDetalhada: "API RESTful completa e documentada para sistema de gestão de biblioteca. Desenvolvida com Java Spring Boot seguindo as melhores práticas, documentação automática com Swagger/OpenAPI, autenticação JWT, validação de dados, tratamento de exceções, testes unitários e de integração, e deploy em Docker.",
@@ -36,24 +19,7 @@ const projetos = [
         imagem: "📚",
         github: "https://github.com"
     },
-    {
-        id: 5,
-        titulo: "Plataforma de Cursos Online",
-        descricao: "Plataforma completa para cursos online com vídeos, certificados e sistema de avaliação.",
-        descricaoDetalhada: "Plataforma completa de cursos online desenvolvida com Angular e Java. Inclui player de vídeo personalizado, sistema de progresso do aluno, emissão automática de certificados, fórum de discussão, sistema de avaliações e testes, painel administrativo para instrutores e dashboard de estatísticas.",
-        tecnologias: ["Angular", "Java", "Spring Boot", "MySQL", "AWS S3"],
-        imagem: "🎓",
-        github: "https://github.com"
-    },
-    {
-        id: 6,
-        titulo: "Sistema de Chat em Tempo Real",
-        descricao: "Aplicação de chat em tempo real com salas privadas e públicas, desenvolvida com WebSocket.",
-        descricaoDetalhada: "Sistema de chat em tempo real completo desenvolvido com Angular e Java Spring Boot. Utiliza WebSocket para comunicação bidirecional, salas de chat privadas e públicas, notificações push, histórico de mensagens, compartilhamento de arquivos, e interface moderna e responsiva.",
-        tecnologias: ["Angular", "Java", "WebSocket", "Spring Boot", "Redis"],
-        imagem: "💬",
-        github: "https://github.com"
-    }
+ 
 ];
 
 // Estado da aplicação
@@ -136,24 +102,6 @@ function restoreNormalMenu() {
     tempButtons.forEach(btn => btn.remove());
 }
 
-function showSection(sectionId) {
-    // Esconder todas as seções
-    const sections = document.querySelectorAll('.section');
-    sections.forEach(section => {
-        section.classList.remove('active');
-    });
-    
-    // Mostrar seção atual
-    const targetSection = document.getElementById(sectionId);
-    if (targetSection) {
-        targetSection.classList.add('active');
-        currentSection = sectionId;
-        updateNavigation();
-        
-        // Scroll suave para o topo
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-}
 
 // Menu Mobile com Animação
 function initMenuMobile() {

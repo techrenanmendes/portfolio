@@ -6,13 +6,13 @@
 }
 
 :root {
-    --primary-color: #6366f1;
+    --primary-color: #5b16e4;
     --secondary-color: #8b5cf6;
-    --dark-bg: #1e1e2e;
+    --dark-bg: #000000;
     --dark-card: #2a2a3e;
     --text-primary: #ffffff;
     --text-secondary: #a0a0a0;
-    --highlight: #818cf8;
+    --highlight: #08d3e2;
     --transition: all 0.3s ease;
 }
 
@@ -137,15 +137,152 @@ header {
 
 /* Home */
 #home {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
     background: linear-gradient(135deg, var(--dark-bg) 0%, var(--dark-card) 100%);
+    flex-direction: column;
+    min-height: auto;
+    padding: 0;
+}
+
+#home.active {
+    display: flex;
 }
 
 .home-content {
     max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 4rem 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Divider Wave */
+.divider-wave {
+    width: 100%;
+    position: relative;
+    transform: rotate(180deg);
+    margin-top: -100px;
+    overflow: hidden;
+}
+
+.divider-wave svg {
+    width: 100%;
+    height: 100px;
+    display: block;
+}
+
+.divider-wave svg path {
+    fill: url(#gradient-wave);
+}
+
+.divider-wave::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(180deg, rgba(91, 22, 228, 0.05) 0%, rgba(139, 92, 246, 0.15) 100%);
+    backdrop-filter: blur(10px);
+    z-index: 0;
+}
+
+.divider-wave::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--primary-color), transparent);
+    opacity: 0.3;
+    z-index: 1;
+}
+
+/* Sobre Section dentro da Home */
+.sobre-section {
+    background: var(--dark-bg);
+    width: 100%;
+    padding: 4rem 0;
+    position: relative;
+}
+
+.sobre-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent 0%, var(--primary-color) 50%, transparent 100%);
+    animation: drawLine 2s ease-in-out;
+    box-shadow: 0 0 10px rgba(91, 22, 228, 0.5);
+}
+
+/* Divider Diagonal */
+.divider-diagonal {
+    width: 100%;
+    position: relative;
+    transform: rotate(180deg);
+    margin-top: -100px;
+    overflow: hidden;
+}
+
+.divider-diagonal svg {
+    width: 100%;
+    height: 100px;
+    display: block;
+}
+
+.divider-diagonal svg path {
+    fill: url(#gradient-diagonal);
+}
+
+.divider-diagonal::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.05) 0%, rgba(91, 22, 228, 0.15) 100%);
+    backdrop-filter: blur(10px);
+    z-index: 0;
+}
+
+.divider-diagonal::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--secondary-color), var(--primary-color), var(--secondary-color), transparent);
+    opacity: 0.4;
+    z-index: 1;
+}
+
+/* Skills Section dentro da Home */
+.skills-section {
+    background: linear-gradient(180deg, var(--dark-bg) 0%, var(--dark-card) 100%);
+    width: 100%;
+    padding: 4rem 0;
+    position: relative;
+}
+
+.skills-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent 0%, var(--secondary-color) 25%, var(--primary-color) 50%, var(--secondary-color) 75%, transparent 100%);
+    animation: drawLineMulti 2.5s ease-in-out;
+    box-shadow: 0 0 15px rgba(139, 92, 246, 0.6), 0 0 25px rgba(91, 22, 228, 0.4);
 }
 
 .home-title {
@@ -537,6 +674,38 @@ footer .container {
     }
 }
 
+@keyframes drawLine {
+    0% {
+        width: 0;
+        left: 50%;
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        width: 100%;
+        left: 0;
+        opacity: 1;
+    }
+}
+
+@keyframes drawLineMulti {
+    0% {
+        width: 0;
+        left: 50%;
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        width: 100%;
+        left: 0;
+        opacity: 1;
+    }
+}
+
 /* Responsivo */
 @media screen and (max-width: 768px) {
     .nav-menu {
@@ -565,6 +734,11 @@ footer .container {
         display: flex;
     }
 
+    .home-content {
+        min-height: 100vh;
+        padding: 2rem 0;
+    }
+
     .home-title {
         font-size: 2.5rem;
     }
@@ -575,6 +749,30 @@ footer .container {
 
     .section-title {
         font-size: 2rem;
+    }
+
+    .divider-wave {
+        margin-top: -60px;
+    }
+
+    .divider-wave svg {
+        height: 60px;
+    }
+
+    .divider-diagonal {
+        margin-top: -60px;
+    }
+
+    .divider-diagonal svg {
+        height: 60px;
+    }
+
+    .sobre-section {
+        padding: 2rem 0;
+    }
+
+    .skills-section {
+        padding: 2rem 0;
     }
 
     .sobre-content {
@@ -618,6 +816,10 @@ footer .container {
 
     .section {
         padding: 80px 0;
+    }
+
+    .home-content {
+        padding: 1.5rem 0;
     }
 
     .home-title {
